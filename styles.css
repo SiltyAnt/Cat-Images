@@ -1,0 +1,12 @@
+html {
+    background-color: rgb(45 45 45);
+    color: aliceblue;
+    text-align: center;
+    align-items: center;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid white;
+    margin: 15px 0;
+}
