@@ -10,3 +10,24 @@ hr {
     border-top: 2px solid white;
     margin: 15px 0;
 }
+
+#mainImage {
+    max-width: 100%;
+    height: auto;
+}
+
+#catDetails {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+#catDetails dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 8px 16px;
+    text-align: left;
+}
+
+#catDetails dd {
+    margin: 0;
+}
